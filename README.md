@@ -190,7 +190,9 @@ In GSSoc'26 **Most contributed Open source** in multiple projects and PR's like 
 
 </div>
 ---
+## My GitHub Contributions
 
+![](./profile-3d-contrib/profile-green-animate.svg)
 ## 🌐 Connect With Me
 
 <div align="center">
