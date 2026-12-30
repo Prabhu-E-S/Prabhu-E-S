@@ -12,7 +12,7 @@
 
 ```
 OS: Indian OS
-Uptime: 18 Years
+Uptime: 19 Years
 Host: National Institute Of Technology Calicut
 Kernel: Electronics and Communication Engineering (ECE)
 
@@ -29,7 +29,7 @@ Robotics.Softwares: MATLAB Simulink, ROS (__Beginner__), Proteus (__Beginner__)
 
 Languages.Real: English, Tamil, Hindi
 Self.Interests: Web Dev, AI/ML, Robotics, Autonomous Systems
-Self.Email: elanprabhu009@gmail.com
+Self.Email: prabhu.e.s.tech@gmail.com
 ```
 
 ---
